@@ -1,0 +1,6 @@
+@CoreAPIJune25_HostAddress = http://localhost:5184
+
+GET {{CoreAPIJune25_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
